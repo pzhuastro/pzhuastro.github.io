@@ -1,0 +1,139 @@
+---
+title: "Research Highlights"
+page-layout: full
+toc: false
+format:
+  html:
+    css:
+      - styles.css
+      - research.css
+---
+
+::: {.research-intro}
+My research explores how active galactic nuclei influence the physical and chemical evolution of galaxies, from nearby spatially resolved systems to growing black holes in the early Universe.
+:::
+
+::::: {.research-grid}
+
+:::: {.research-card}
+
+![Spatially resolved excitation maps of a Seyfert galaxy](images/research_agn1.png){.research-card-image}
+
+::: {.research-card-overlay}
+
+[AGN Feedback]{.research-topic}
+
+## [Central Shocks in Seyfert Galaxies](research/central-shock.qmd){.card-link}
+
+Revealing how AGN-driven jets and winds disturb gas both along and perpendicular to their outflow axes.
+
+[Explore this research →]{.read-more}
+
+:::
+
+[Open research page](research/central-shock.qmd){.research-card-hit-area aria-label="Read about central shocks in Seyfert galaxies"}
+
+::::
+
+:::: {.research-card}
+
+![Gas-phase metallicity map of an active galaxy](images/research-metals.png){.research-card-image}
+
+::: {.research-card-overlay}
+
+[AGN Chemical Evolution]{.research-topic}
+
+## [Metal-Rich AGN-driven Outflows](research/chemical-feedback.qmd){.card-link}
+
+Revealing that AGN-driven outflows carry 40–100% more metal-rich gas than neighboring star-forming regions.
+
+[Explore this research →]{.read-more}
+
+:::
+
+[Open research page](research/chemical-feedback.qmd){.research-card-hit-area aria-label="Read about metal-rich AGN-driven outflows"}
+
+::::
+
+:::: {.research-card}
+
+![Best-fit models for nitrogen-enhanced galaxies at cosmic dawn](images/research-highz-agn.png){.research-card-image}
+
+::: {.research-card-overlay}
+
+[COSMIC DAWN]{.research-topic}
+
+## Widespread AGN Activity in Nitrogen-enhanced Galaxies
+
+Finding AGN-dominated excitation in seven of eight nitrogen-enhanced galaxies at $z>5$.
+
+[Explore this research →]{.read-more}
+
+:::
+
+[Open research page](research/high-redshift-agn.qmd){.research-card-hit-area aria-label="Read about AGN activity in nitrogen-enhanced galaxies at cosmic dawn"}
+
+::::
+
+:::: {.research-card}
+
+![A Theoretical three-dimensional diagnostic diagram for identifying shocks.](images/3D-diagram1.png){.research-card-image}
+
+::: {.research-card-overlay}
+
+[SHOCKS DIAGNOSTIC TOOLS]{.research-topic}
+
+## A Theoretical 3D Diagram for Identifying Shocks
+
+Separating star formation, AGN photoionization, and shocks using physically grounded emission-line models.
+
+[Explore this research →]{.read-more}
+
+:::
+
+[Open research page](research/3D-diagram.qmd){.research-card-hit-area aria-label="Read about the theoretical 3D diagnostic diagram"}
+
+::::
+
+:::: {.research-card}
+
+![Theoretical metallicity diagnostics for AGN narrow-line regions.](images/ZOP1.png){.research-card-image}
+
+::: {.research-card-overlay}
+
+[AGN EMISSION-LINE DIAGNOSTICS]{.research-topic}
+
+## A Unified Suite of Diagnostics for AGN Narrow-Line Regions
+
+Providing a unified suite of 35 ultraviolet and optical diagnostics for measuring metallicity, ionization parameter, gas pressure, and the AGN ionizing spectral shape.
+
+[Explore this research →]{.read-more}
+
+:::
+
+[Open research page](research/agn-diagnostics.qmd){.research-card-hit-area aria-label="Read about the unified AGN narrow-line-region diagnostics"}
+
+::::
+
+:::: {.research-card}
+
+![An observation-calibrated photoionization model for AGN narrow-line regions.](images/agn-model3.png){.research-card-image}
+
+::: {.research-card-overlay}
+
+[AGN PHOTOIONIZATION MODELING]{.research-topic}
+
+## A Self-Consistent Photoionization Model for AGN Narrow-Line Regions
+
+Reproducing observed AGN emission lines from ultraviolet to infrared wavelengths with an observation-calibrated physical model.
+
+[Explore this research →]{.read-more}
+
+:::
+
+[Open research page](research/agn-photoionization-model.qmd){.research-card-hit-area aria-label="Read about the self-consistent AGN narrow-line-region model"}
+
+::::
+
+:::::
+

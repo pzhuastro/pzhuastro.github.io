@@ -1,0 +1,72 @@
+---
+title: "Widespread AGN Activity in Nitrogen-enhanced Galaxies"
+subtitle: "Seven of eight nitrogen-enhanced galaxies at cosmic dawn contain evidence for active black holes"
+page-layout: article
+toc: true
+toc-title: "On this page"
+format:
+  html:
+    anchor-sections: false
+    css:
+      - ../styles.css
+      - ../research.css
+      - ../research-detail.css
+---
+
+## Scientific question
+
+::: {.justified}
+
+JWST has discovered galaxies at $z\gtrsim5$ with unexpectedly strong ultraviolet nitrogen emission lines. Their inferred nitrogen-to-oxygen ratios reach $-0.8\lesssim\log({\rm N/O})\lesssim0.4$. Given their low metallicities, these exceptionally high N/O ratios challenge existing models of nucleosynthesis and early galaxy evolution. However, AGN photoionization can alter the emission-line diagnostics used to interpret metallicity and N/O ratio. Are these galaxies genuinely nitrogen-enhanced, what powers their spectra, and what physical environments produce their excess nitrogen?
+
+:::
+
+## Approach
+
+::: {.justified}
+
+I developed nitrogen-enhanced photoionization models for both AGN narrow-line regions and H II regions. By jointly comparing these models with the available UV and optical emission-line fluxes, as well as UV equivalent widths of eight galaxies at \(5<z<10\), we simultaneously constrained their dominant excitation source, nitrogen abundance, metallicity, ionization parameter, and gas pressure.
+
+:::
+
+## Key findings
+
+- **AGN activity is widespread:** Seven of the eight nitrogen-enhanced galaxies are best described by AGN-dominated models.
+- **The nitrogen enhancement is genuine:** Accounting for AGN emission changes the inferred N/O ratios by no more than approximately 0.1 dex.
+- **The galaxies are dense and compact:** All eight exhibit high ionization parameters and moderate-to-high gas pressures.
+- **Massive stellar systems likely supply the nitrogen:** Super star clusters containing Wolf–Rayet and other massive stars are the most likely source of the elevated nitrogen abundance.
+- **Equivalent-width diagnostics are especially effective:** UV diagrams incorporating equivalent widths provide the most robust separation of AGNs and star-forming galaxies when nitrogen abundance varies.
+
+These results reveal a close connection between nitrogen-enhanced environments and active black-hole growth at cosmic dawn. AGNs are present in nearly the entire sample, but their emission cannot explain away the extreme nitrogen abundances.
+
+::: {.research-figure-stack}
+
+![](../images/high-zN.png){.stacked-research-image}
+
+![](../images/high-zN1.png){.stacked-research-image}
+
+::: {.combined-figure-caption}
+
+**Top:** Best-fit models compared with the observed UV and optical emission-line fluxes.
+**Bottom:** The corresponding comparison for rest-frame UV equivalent widths. The models reproduce most measurements and favor AGN excitation 
+in seven of the eight galaxies. See the associated publication for details.
+
+:::
+
+:::
+
+## Associated publication
+
+::: {.publication-card}
+
+### The Nature of Nitrogen-enhanced High-redshift Galaxies
+
+**P. Zhu**, J. Trussler, and L. J. Kewley
+
+*The Astrophysical Journal*, **998**, 5 (2026)
+
+[Read the journal article →](https://doi.org/10.3847/1538-4357/ae28d4){.paper-button}
+
+[Read the arXiv preprint →](https://arxiv.org/abs/2512.04043){.paper-button}
+
+:::

@@ -1,0 +1,34 @@
+project:
+  type: website
+
+website:
+  title: "Peixin Zhu (朱佩欣)"
+  navbar:
+    title: false
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research Highlights
+      - href: publications.qmd
+        text: Publications
+      - href: files/PZhu_CV.pdf
+        text: CV
+#      - href: teaching.qmd
+#        text: Teaching & Outreach
+    right:
+      - icon: github
+        href: https://github.com/pzhuastro
+      - icon: envelope
+        href: mailto:peixin.zhu@cfa.harvard.edu
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+
+

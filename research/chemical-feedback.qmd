@@ -1,0 +1,59 @@
+---
+title: "AGN-driven Outflows Carry Metal-Rich Gas"
+subtitle: "Mapping the chemical and physical conditions of ionized gas across nine nearby active galaxies"
+page-layout: article
+toc: true
+toc-title: "On this page"
+format:
+  html:
+    anchor-sections: false
+    css:
+      - ../styles.css
+      - ../research.css
+      - ../research-detail.css
+---
+
+## Scientific question
+
+::: {.justified}
+
+Active galactic nuclei can drive powerful outflows that transport gas throughout their host galaxies. But do these outflows simply redistribute the existing interstellar medium, or do they also alter its chemical and physical properties? Answering this question requires spatially resolved measurements that distinguish AGN-ionized gas from nearby star-forming regions.
+
+:::
+
+## Approach
+
+::: {.justified}
+
+Building on our decomposition of star formation, AGN photoionization, and shocks, I developed a framework for mapping gas-phase metallicity, ionization parameter, and gas pressure in both H II- and AGN-dominated regions. We applied theoretical emission-line diagnostics to VLT/MUSE observations of nine nearby Seyfert galaxies, enabling a consistent comparison of chemical and physical properties of the ionized gas in their AGN narrow-line regions and surrounding star-forming regions.
+
+:::
+
+## Key findings
+
+- **Metal-rich gas in AGN NLRs:** AGN narrow-line regions are systematically **0.15–0.30 dex more metal-rich** than nearby circumnuclear star-forming regions, an enhancement of approximately **40–100%**.
+- **Central metallicity peaks:** The most metal-rich gas is generally found near the active nucleus.
+- **Enrichment along outflows:** Elevated metallicities extend outward along the AGN ionization cones until they reach the surrounding H II-dominated gas.
+- **Higher ionization:** AGN-dominated regions also exhibit systematically higher ionization parameters than neighboring star-forming regions.
+
+These results show that AGN-driven outflows do not simply carry chemically uniform gas outward. The observed metallicity excess points to additional enrichment or metal-release processes operating near the galactic nucleus, followed by the outward transport of this metal-rich material.
+
+::: {.research-figure}
+
+![Gas-phase metallicity in NGC 1386 overlaid on an HST image. The central AGN narrow-line region and outflows contain more metal-rich gas than the surrounding circumnuclear star-forming regions.](../images/research-metals.png)
+
+:::
+
+## Associated publication
+
+::: {.publication-card}
+
+### Mapping the Gas-Phase Metallicity, Ionization Parameter, and Gas Pressure in Active Galaxies
+
+**P. Zhu**, L. J. Kewley, D. Ł. Król, G. Fabbiano, M. Elvis, L. Hernquist, K. Wang, A. M. Garcia, and A. Trindade Falcão
+
+*The Astrophysical Journal*, 2026, submitted
+
+[Read the arXiv preprint →](YOUR-ARXIV-LINK){.paper-button}
+
+:::

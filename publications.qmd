@@ -1,0 +1,16 @@
+---
+title: "Publications"
+page-layout: full
+toc: false
+format:
+  html:
+    css:
+      - styles.css
+      - publications.css
+---
+
+::: {.publications-summary}
+
+My complete and up-to-date publication record is available through [NASA ADS](https://ui.adsabs.harvard.edu/search/p_=0&q=orcid%3A0000-0002-1333-147X&sort=date%20desc%2C%20bibcode%20desc) and [ORCID](https://orcid.org/0000-0002-1333-147X).
+
+:::

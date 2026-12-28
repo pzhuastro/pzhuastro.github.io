@@ -1,0 +1,65 @@
+---
+title: "A Theoretical 3D Diagram for Identifying Shocks"
+subtitle: "A physically grounded framework for separating star formation, AGN photoionization, and shocks"
+page-layout: article
+toc: true
+toc-title: "On this page"
+format:
+  html:
+    anchor-sections: false
+    css:
+      - ../styles.css
+      - ../research.css
+      - ../research-detail.css
+---
+
+## Scientific question
+
+::: {.justified}
+
+Star formation, AGN photoionization, and shocks often coexist in galaxy centers and produce overlapping optical emission-line signatures. Traditional two-dimensional diagnostic diagrams cannot reliably distinguish shocks from other excitation sources, while existing three-dimensional methods are largely empirical and may not remain valid across the diverse physical conditions found in galaxies. This difficulty in identifying shocks has been a major obstacle to determining where they occur and how they contribute to stellar and AGN feedback.
+
+:::
+
+## Approach
+
+::: {.justified}
+
+I developed a theoretical three-dimensional diagnostic diagram that combines self-consistent models of H II regions, AGN narrow-line regions, and shocks. The framework explicitly accounts for variations in the AGN radiation field, shock velocity, metallicity, ionization parameter, and other interstellar-medium properties, providing a physically grounded alternative to empirical classification methods.
+
+:::
+
+## Key advances
+
+- **Three excitation sources separated simultaneously:** The diagram distinguishes star formation, AGN photoionization, and shocks within a common theoretical framework.
+- **Broad physical conditions included:** Variations in the AGN radiation field, shock velocity, and interstellar-medium properties are incorporated directly into the model grids.
+- **More robust shock identification:** The theoretical framework is less dependent on the properties of a particular empirical calibration sample.
+- **Applicable to spatially resolved spectroscopy:** The diagnostic enables the excitation structure of galaxies to be mapped spaxel by spaxel.
+
+Applying this diagnostic to VLT/MUSE observations of nine nearby Seyfert galaxies revealed a common spatial pattern of star formation, AGN photoionization, and central shocks.
+
+[Explore the central-shock study →](central-shock.qmd){.paper-button}
+
+::: {.research-figure}
+
+![Left: The theoretical 3D diagnostic diagram developed to separate star
+formation, AGN photoionization, fast shocks, and pure shocks. Right: Each data point represents
+one spaxel from the VLT/MUSE IFU observations and is color-coded by the fractional
+contribution from fast shocks. An interactive version of the 3D diagram can be found in Figure 2
+of the online journal.](../images/3D-diagram.png)
+
+:::
+
+## Associated publication
+
+::: {.publication-card}
+
+### A Theoretical Three-Dimensional Diagram to Separate Star Formation, Active Galactic Nuclei, and Shocks in Galaxies
+
+**P. Zhu**, L. J. Kewley, R. S. Sutherland, and K. Grasha
+
+*The Astrophysical Journal*, **988**, 261 (2025)
+
+[Read the journal article →](https://iopscience.iop.org/article/10.3847/1538-4357/ade78f){.paper-button}
+
+:::

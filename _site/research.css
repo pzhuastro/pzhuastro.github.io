@@ -1,0 +1,521 @@
+/* ============================================================
+   Research-page background
+   ============================================================ */
+
+body {
+  background-image:
+    linear-gradient(
+      rgba(5, 15, 30, 0.55),
+      rgba(5, 15, 30, 0.70)
+    ),
+    url("images/background.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+
+/* ============================================================
+   Main page layout
+   ============================================================ */
+
+main.content {
+  max-width: none;
+  color: white;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+
+/* ============================================================
+   Research-page title
+   ============================================================ */
+
+.quarto-title-block {
+  max-width: 1280px;
+  margin: 2.5rem auto 0;
+  padding: 0 2rem;
+}
+
+.quarto-title .title {
+  color: white;
+  font-size: 3rem;
+  text-shadow: 0 3px 15px rgba(0, 0, 0, 0.55);
+}
+
+
+/* ============================================================
+   Research introduction
+   ============================================================ */
+
+.research-intro {
+  max-width: 1050px;
+  margin: 1rem auto 2rem;
+  padding: 1.2rem 1.7rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 1.15rem;
+  line-height: 1.7;
+  background: rgba(5, 17, 32, 0.55);
+  border: 1px solid rgba(140, 255, 232, 0.22);
+  border-radius: 14px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+
+/* ============================================================
+   Two-column research-card grid
+   ============================================================ */
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+
+/* ============================================================
+   Research card
+   ============================================================ */
+
+.research-card {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 7 / 7;
+  min-width: 0;
+  overflow: hidden;
+  cursor: pointer;
+  background: #071522;
+  border: 1px solid rgba(140, 255, 232, 0.30);
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.40);
+  isolation: isolate;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Remove the default paragraph spacing around the image */
+
+.research-card > p:first-child {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+
+/* ============================================================
+   Representative image
+   ============================================================ */
+
+.research-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  filter: none;
+  transition:
+    transform 0.40s ease,
+    filter 0.35s ease;
+}
+
+/* Use these classes when cropping a combined two-panel figure */
+
+.show-left-panel {
+  object-position: left center;
+}
+
+.show-right-panel {
+  object-position: right center;
+}
+
+
+/* ============================================================
+   Hover prompt
+   ============================================================ */
+
+.research-card::before {
+  position: absolute;
+  right: 0.9rem;
+  bottom: 0.9rem;
+  z-index: 4;
+  content: "Hover to explore";
+  padding: 0.35rem 0.65rem;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+  background: rgba(3, 12, 25, 0.68);
+  border: 1px solid rgba(168, 255, 240, 0.48);
+  border-radius: 6px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  transition: opacity 0.25s ease;
+}
+
+
+/* ============================================================
+   Gradient shown only during hover or keyboard focus
+   ============================================================ */
+
+.research-card::after {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  content: "";
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(
+    to top,
+    rgba(3, 12, 25, 0.98) 0%,
+    rgba(3, 12, 25, 0.88) 35%,
+    rgba(3, 12, 25, 0.45) 62%,
+    rgba(3, 12, 25, 0.06) 88%,
+    rgba(3, 12, 25, 0.00) 100%
+  );
+  transition: opacity 0.35s ease;
+}
+
+
+/* ============================================================
+   Text overlay
+   ============================================================ */
+
+.research-card-overlay {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+  padding: 1.35rem 1.5rem 1.45rem;
+  color: white;
+  font-family: var(--bs-body-font-family), sans-serif;
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.research-topic {
+  color: #76f7df;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.research-card-overlay h2 {
+  margin: 0.35rem 0 0.55rem;
+  padding: 0;
+  color: white;
+  font-size: 1.45rem;
+  font-weight: 650;
+  line-height: 1.18;
+  border: none;
+}
+
+.research-card-overlay p {
+  margin: 0 0 0.65rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.91rem;
+  line-height: 1.45;
+}
+
+.card-link {
+  color: white !important;
+  text-decoration: none !important;
+}
+
+/* Extend the title link across the entire card */
+
+.card-link::after {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  content: "";
+}
+
+.read-more {
+  display: inline-block;
+  margin-top: 0.15rem;
+  color: #a8fff0;
+  font-size: 0.90rem;
+  font-weight: 650;
+}
+
+
+/* ============================================================
+   Hover and keyboard interaction
+   ============================================================ */
+
+.research-card:hover,
+.research-card:focus-within {
+  transform: translateY(-5px);
+  border-color: rgba(118, 247, 223, 0.65);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.55);
+}
+
+.research-card:hover::before,
+.research-card:focus-within::before {
+  opacity: 0;
+}
+
+.research-card:hover::after,
+.research-card:focus-within::after {
+  opacity: 1;
+}
+
+.research-card:hover .research-card-overlay,
+.research-card:focus-within .research-card-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.research-card:hover .research-card-image,
+.research-card:focus-within .research-card-image {
+  filter: brightness(0.82);
+  transform: scale(1.025);
+}
+
+.research-card:focus-within {
+  outline: 3px solid #76f7df;
+  outline-offset: 3px;
+}
+
+
+/* ============================================================
+   Touchscreen behavior
+   Touchscreens have no persistent hover, so show the text.
+   ============================================================ */
+
+@media (hover: none) {
+  .research-card::before {
+    display: none;
+  }
+
+  .research-card::after {
+    opacity: 1;
+  }
+
+  .research-card-overlay {
+    opacity: 1;
+    transform: none;
+  }
+
+  .research-card-image {
+    filter: brightness(0.82);
+  }
+}
+
+
+/* ============================================================
+   Responsive layout
+   ============================================================ */
+
+@media (max-width: 800px) {
+  .quarto-title-block {
+    padding: 0 1rem;
+  }
+
+  .quarto-title .title {
+    font-size: 2.3rem;
+  }
+
+  .research-intro {
+    margin-right: 1rem;
+    margin-left: 1rem;
+  }
+
+  .research-grid {
+    grid-template-columns: 1fr;
+    gap: 1.3rem;
+    padding: 0 1rem 3rem;
+  }
+
+  .research-card {
+    aspect-ratio: 7 / 7;
+  }
+
+  .research-card-overlay {
+    padding: 1.15rem 1.25rem 1.3rem;
+  }
+
+  .research-card-overlay h2 {
+    font-size: 1.3rem;
+  }
+
+  .research-card-overlay p {
+    font-size: 0.86rem;
+  }
+}
+
+
+/* ============================================================
+   Dark glass-style navigation bar
+   ============================================================ */
+
+.navbar {
+  background: rgba(5, 18, 32, 0.86) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(105, 255, 226, 0.35);
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Site name and navigation links */
+
+.navbar-brand,
+.navbar-nav .nav-link,
+.quarto-navbar-tools .quarto-navigation-tool {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+
+/* Current page */
+
+.navbar-nav .nav-link.active {
+  color: #76f7df !important;
+  font-weight: 600;
+}
+
+
+/* Navbar hover effect */
+
+.navbar-brand:hover,
+.navbar-nav .nav-link:hover,
+.quarto-navbar-tools .quarto-navigation-tool:hover {
+  color: #a8fff0 !important;
+}
+
+
+/* Mobile menu button */
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.50);
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ============================================================
+   Revised card interaction:
+   show text by default; reveal the full figure on hover
+   ============================================================ */
+
+/* Remove the previous "Hover to explore" prompt */
+.research-card::before {
+  display: none;
+}
+
+/* Keep the image at normal brightness by default */
+.research-card-image {
+  filter: none;
+  transform: scale(1);
+}
+
+/* Show a moderate bottom gradient by default */
+.research-card::after {
+  opacity: 1;
+  background: linear-gradient(
+    to top,
+    rgba(3, 12, 25, 0.96) 0%,
+    rgba(3, 12, 25, 0.76) 30%,
+    rgba(3, 12, 25, 0.30) 56%,
+    rgba(3, 12, 25, 0.04) 78%,
+    rgba(3, 12, 25, 0.00) 100%
+  );
+}
+
+/* Show the project information by default */
+.research-card-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Remove the gradient when hovering */
+.research-card:hover::after {
+  opacity: 0;
+}
+
+/* Hide the text when hovering */
+.research-card:hover .research-card-overlay {
+  opacity: 0;
+  transform: translateY(12px);
+}
+
+/* Display and slightly enlarge the unobscured figure */
+.research-card:hover .research-card-image {
+  filter: none;
+  transform: scale(1.02);
+}
+
+/* Keep text visible for keyboard users */
+.research-card:focus-within::after {
+  opacity: 1;
+}
+
+.research-card:focus-within .research-card-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Touchscreens have no hover, so retain the default overlay */
+@media (hover: none) {
+  .research-card::after {
+    opacity: 1;
+  }
+
+  .research-card-overlay {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .research-card-image {
+    filter: none;
+    transform: none;
+  }
+}
+
+/* Make the entire research card clickable */
+.research-card-hit-area {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: block;
+  color: transparent !important;
+  font-size: 0;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+/* Keyboard-accessibility indicator */
+.research-card:has(.research-card-hit-area:focus-visible) {
+  outline: 3px solid #76f7df;
+  outline-offset: 4px;
+}
+
+/* Indicate that the revealed figure is clickable */
+.research-card:hover {
+  cursor: pointer;
+  border-color: rgba(118, 247, 223, 0.75);
+  box-shadow:
+    0 18px 45px rgba(0, 0, 0, 0.55),
+    0 0 20px rgba(118, 247, 223, 0.18);
+}
+

@@ -1,0 +1,35 @@
+{
+  "teaching.qmd": {
+    "teaching.html": "cfc434ed"
+  },
+  "research.qmd": {
+    "research.html": "50d8185b"
+  },
+  "index.qmd": {
+    "index.html": "c4deeb7a"
+  },
+  "publications.qmd": {
+    "publications.html": "1770b25d"
+  },
+  "cv.qmd": {
+    "cv.html": "bf320815"
+  },
+  "research/chemical-feedback.qmd": {
+    "chemical-feedback.html": "533acc99"
+  },
+  "research/3D-diagram.qmd": {
+    "3D-diagram.html": "333539f8"
+  },
+  "research/high-redshift-agn.qmd": {
+    "high-redshift-agn.html": "e8c74985"
+  },
+  "research/central-shock.qmd": {
+    "central-shock.html": "b720fb75"
+  },
+  "research/agn-photoionization-model.qmd": {
+    "agn-photoionization-model.html": "dc9749ec"
+  },
+  "research/agn-diagnostics.qmd": {
+    "agn-diagnostics.html": "21350045"
+  }
+}

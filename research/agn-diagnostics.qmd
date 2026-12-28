@@ -1,0 +1,70 @@
+---
+title: "A Suite of Theoretical Diagnostics for AGN Narrow-Line Regions"
+subtitle: "Thirty-five ultraviolet and optical diagnostics for measuring the physical and chemical conditions of gas in AGN narrow-line regions"
+page-layout: article
+toc: true
+toc-title: "On this page"
+format:
+  html:
+    anchor-sections: false
+    css:
+      - ../styles.css
+      - ../research.css
+      - ../research-detail.css
+---
+
+## Scientific question
+
+::: {.justified}
+
+Strong emission lines are among the most powerful probes of the physical and chemical conditions surrounding actively accreting black holes. However, only a limited number of theoretical metallicity diagnostics had been developed for AGN narrow-line regions, and differences among their underlying photoionization models caused inferred metallicities to disagree by as much as 0.5 dex. A unified set of diagnostics is therefore essential for obtaining reliable and internally consistent measurements of AGN narrow-line-region gas.
+
+:::
+
+## Approach
+
+::: {.justified}
+
+Using the self-consistent AGN photoionization model developed in Zhu et al. (2023), I constructed 35 ultraviolet and optical emission-line diagnostics for measuring gas-phase metallicity, ionization parameter, gas pressure, and the peak energy of the AGN ionizing radiation field.
+
+I quantified the sensitivity of each diagnostic to secondary parameters, including gas pressure, ionization parameter, AGN spectral shape, and the adopted nitrogen-abundance relation. Based on these tests, I identified the most robust line-ratio combinations and provided practical recommendations for selecting diagnostics under different observational conditions.
+
+:::
+
+## Key findings
+
+- **A unified suite of 35 diagnostics:** All diagnostics are derived from the same physical model, enabling internally consistent measurements across ultraviolet and optical wavelengths.
+
+- **Four measurable properties:** The diagnostics constrain gas-phase metallicity, ionization parameter, gas pressure, and the peak energy of the AGN radiation field.
+
+- **Reduced parameter degeneracies:** Carefully selected line-ratio combinations minimize sensitivity to secondary physical parameters and, under favorable conditions, can reduce model-driven metallicity uncertainties to approximately 0.05 dex.
+
+- **Distinct AGN and H II-region calibrations:** Diagnostics developed for star-forming regions and AGN narrow-line regions cannot be used interchangeably without introducing systematic biases.
+
+This unified framework enables consistent studies of AGN-dominated galaxies across a broad range of wavelengths and redshifts, from nearby active galaxies to systems observed with JWST in the early Universe.
+
+::: {.research-figure-stack}
+
+![](../images/ZOP.png){.stacked-research-image}
+
+![](../images/ZUV.png){.stacked-research-image}
+
+::: {.combined-figure-caption}
+
+**Top:** Optical AGN metallicity diagnostics. **Bottom:** Ultraviolet AGN metallicity diagnostics. Each panel shows how the predicted emission-line ratios vary with metallicity. Color denotes the ionization parameter, $\log(U)$, while solid and dashed curves represent AGN radiation fields with different peak energies. Calibration formulae for these metallicity diagnostics, together with additional diagnostics for ionization parameter, gas pressure, and AGN radiation-field peak energy, are provided in the associated publication.
+
+:::
+
+## Associated publication
+
+::: {.publication-card}
+
+### Theoretical Diagnostics for Narrow-line Regions of Active Galactic Nuclei
+
+**P. Zhu**, L. J. Kewley, and R. S. Sutherland
+
+*The Astrophysical Journal*, **977**, 187 (2024)
+
+[Read the journal article →](https://doi.org/10.3847/1538-4357/ad8f37){.paper-button}
+
+:::

@@ -1,0 +1,27 @@
+---
+title: "Peixin Zhu (朱佩欣)"
+image: images/IMG_3165.JPG
+format:
+  html:
+    css: home.css
+about:
+  template: jolla
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:peixin.zhu@cfa.harvard.edu
+    - icon: file-earmark-person
+      text: CV
+      href: files/PZhu_CV.pdf
+    - text: ADS
+      href: https://ui.adsabs.harvard.edu/search/p_=0&q=orcid%3A0000-0002-1333-147X&sort=date%20desc%2C%20bibcode%20desc
+    - text: ORCID
+      href: https://orcid.org/0000-0002-1333-147X
+---
+<p class="tagline">AGN Feedback · Chemical Evolution · Black-Hole Growth</p>
+
+::: {style="text-align: justify;"}
+
+Nice to meet you, and welcome to my homepage! I am an astrophysicist studying how active galactic nuclei shape the evolution of their host galaxies. I combine theoretical modeling, spatially resolved spectroscopy, and multiwavelength observations to investigate AGN feedback, chemical evolution, and black-hole growth. I am currently a fifth-year PhD student at Harvard University, working with Professor Lisa Kewley.
+
+:::

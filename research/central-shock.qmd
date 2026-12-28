@@ -1,0 +1,75 @@
+---
+title: "AGN Feedback Drives Central Shocks in Seyfert Galaxies"
+subtitle: "Spatially separating star formation, AGN photoionization, and shocks in nine nearby active galaxies"
+page-layout: article
+toc: true
+toc-title: "On this page"
+format:
+  html:
+    anchor-sections: false
+    css:
+      - ../styles.css
+      - ../research.css
+      - ../research-detail.css
+---
+
+## Scientific question
+
+::: {.justified}
+
+Active galactic nuclei influence their host galaxies through radiation, jets, outflows, and shocks. However, these mechanisms often coexist with star formation in galaxy centers and produce similar emission-line signatures. This overlap has made it difficult to determine where shocks occur and how broadly AGN feedback affects the surrounding interstellar medium.
+
+:::
+
+## Approach
+
+::: {.justified}
+
+Using the theoretical three-dimensional diagnostic diagram I developed, we conducted the first systematic spatial decomposition of star formation, AGN photoionization, and shocks across the central regions of nine nearby Seyfert galaxies. This framework allows the fractional contribution of each excitation source to be mapped throughout each galaxy.
+
+:::
+
+## Key findings
+
+- **Circumnuclear star formation:** Star-forming rings or arcs occur at projected radii of approximately 0.8–6 kpc.
+- **AGN-photoionized bicones:** AGN radiation ionizes gas along biconical structures extending to kiloparsec scales.
+- **Central fast shocks:** Fast shocks are concentrated near the galaxy centers and frequently extend perpendicular to the AGN ionization cones.
+- **Surrounding pure shocks:** Lower-velocity shock-dominated gas surrounds the central fast shocks and also appears locally within star-forming rings.
+
+Together, these structures reveal a recurring mode of AGN feedback in which jets or winds disturb not only gas along the visible outflow axis but also gas perpendicular to it. AGNs can therefore influence a substantially broader region of their host galaxies than the ionization cones alone would suggest.
+
+::: {.research-figure}
+
+![Excitation-source decompositions of NGC 1386 and NGC 424, illustrating the spatial distributions of star formation, AGN photoionization, fast shocks, and pure shocks.](../images/research-agn.jpg)
+
+:::
+
+## Associated publication
+
+::: {.publication-card}
+
+### Common Excitation Patterns of Star Formation, Active Galactic Nuclei, and Shocks in Seyfert Galaxies
+
+**P. Zhu**, L. J. Kewley, D. Ł. Król, G. Fabbiano, L. Hernquist, R. Sutherland, A. Trindade Falcão, M. Elvis, and R. Middei
+
+*The Astrophysical Journal*, **1009**, 30 (2026)
+
+[Read the journal article →](https://iopscience.iop.org/article/10.3847/1538-4357/ae9956){.paper-button}
+
+:::
+
+## Press and media coverage
+
+::: {.press-coverage}
+
+- **Center for Astrophysics | Harvard & Smithsonian** — [“New Study Reveals Common Pattern of Black Hole Activity Shaping Nearby Galaxies”](https://www.cfa.harvard.edu/news/new-study-reveals-common-pattern-black-hole-activity-shaping-nearby-galaxies)
+
+- **Smithsonian Magazine** — [“Active Supermassive Black Holes May Be Engines of Star Formation, Not Just Destruction, Study Suggests”](https://www.smithsonianmag.com/smithsonian-institution/active-supermassive-black-holes-may-be-engines-of-star-formation-not-just-destruction-study-suggests-180989517/)
+
+- **Phys.org** — [“Active Black Holes Reveal Star-Forming Rings and Shock Waves in Nine Nearby Galaxies”](https://phys.org/news/2026-09-black-holes-reveal-star-nearby.html)
+
+- **ScholarPeer** — [“Growing Black Holes Line Up Stars, Light and Shockwaves”](https://scholarpeer.com/growing-black-holes-line-up-stars-light-and-shockwaves/)
+
+**Additional coverage:** *Universe Today*, *Space.com*, and *Time News*.
+
+:::
