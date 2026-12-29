@@ -1,0 +1,65 @@
+---
+title: "A Self-Consistent Model of AGN Narrow-Line Regions"
+subtitle: "An observation-calibrated photoionization framework spanning ultraviolet to infrared wavelengths"
+page-layout: article
+toc: true
+toc-title: "On this page"
+format:
+  html:
+    anchor-sections: false
+    css:
+      - ../styles.css
+      - ../research.css
+      - ../research-detail.css
+---
+
+## Scientific question
+
+::: {.justified}
+
+Emission lines from active galactic nucleus (AGN) narrow-line regions encode the physical and chemical conditions of gas surrounding growing black holes. However, previous photoionization models adopted different treatments of dust, elemental abundances, ionizing radiation, and atomic physics. These inconsistent assumptions produced substantially different emission-line predictions and caused inferred metallicities to disagree by as much as 0.5 dex.
+
+:::
+
+## Approach
+
+::: {.justified}
+
+I systematically quantified how dust depletion, abundance scaling relations, AGN radiation fields, and the choice of photoionization code affect predicted emission lines. By directly comparing models generated with CLOUDY and MAPPINGS with observed AGN spectra, I developed a self-consistent, observation-calibrated framework for AGN narrow-line regions.
+
+The preferred model combines dust-depleted, radiation-pressure-dominated gas, nonlinear elemental-abundance relations, and the updated atomic physics implemented in MAPPINGS V.
+
+:::
+
+## Key findings
+
+- **Consistent multiwavelength predictions:** The model reproduces observed AGN emission lines across ultraviolet, optical, and infrared wavelengths.
+- **Physically motivated abundances:** Nonlinear elemental-abundance relations substantially improve agreement with observations.
+- **Realistic treatment of dust:** Dust depletion and radiation pressure are essential for describing AGN narrow-line-region conditions.
+- **A common theoretical foundation:** The model provides a unified basis for interpreting AGN spectra across different wavelengths and redshifts.
+
+This framework establishes a new benchmark for measuring the physical conditions of AGN narrow-line regions and for identifying AGNs when conventional optical classification methods are unavailable.
+
+::: {.research-figure}
+
+![Comparison of AGN photoionization-model predictions with observed narrow-line-region emission. Replace this placeholder with a representative figure from the study.](../images/research-agn-model-detail.jpg)
+
+:::
+
+## Model availability
+
+The photoionization models and associated resources are publicly available through [GitHub](https://github.com/pzhuastro){.paper-button}.
+
+## Associated publication
+
+::: {.publication-card}
+
+### A New Photoionization Model of the Narrow-line Region in Active Galactic Nuclei
+
+**P. Zhu**, L. J. Kewley, and R. S. Sutherland
+
+*The Astrophysical Journal*, **954**, 175 (2023)
+
+[Read the journal article →](https://doi.org/10.3847/1538-4357/acd757){.paper-button}
+
+:::

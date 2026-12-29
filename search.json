@@ -1,0 +1,289 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Peixin Zhu (朱佩欣)",
+    "section": "",
+    "text": "AGN Feedback · Chemical Evolution · Black-Hole Growth\n\n\nNice to meet you, and welcome to my homepage! I am an astrophysicist studying how active galactic nuclei shape the evolution of their host galaxies. I combine theoretical modeling, spatially resolved spectroscopy, and multiwavelength observations to investigate AGN feedback, chemical evolution, and black-hole growth. I am currently a fifth-year PhD student at Harvard University, working with Professor Lisa Kewley."
+  },
+  {
+    "objectID": "research/high-redshift-agn.html",
+    "href": "research/high-redshift-agn.html",
+    "title": "Widespread AGN Activity in Nitrogen-enhanced Galaxies",
+    "section": "",
+    "text": "JWST has discovered galaxies at \\(z\\gtrsim5\\) with unexpectedly strong ultraviolet nitrogen emission lines. Their inferred nitrogen-to-oxygen ratios reach \\(-0.8\\lesssim\\log({\\rm N/O})\\lesssim0.4\\). Given their low metallicities, these exceptionally high N/O ratios challenge existing models of nucleosynthesis and early galaxy evolution. However, AGN photoionization can alter the emission-line diagnostics used to interpret metallicity and N/O ratio. Are these galaxies genuinely nitrogen-enhanced, what powers their spectra, and what physical environments produce their excess nitrogen?"
+  },
+  {
+    "objectID": "research/high-redshift-agn.html#scientific-question",
+    "href": "research/high-redshift-agn.html#scientific-question",
+    "title": "Widespread AGN Activity in Nitrogen-enhanced Galaxies",
+    "section": "",
+    "text": "JWST has discovered galaxies at \\(z\\gtrsim5\\) with unexpectedly strong ultraviolet nitrogen emission lines. Their inferred nitrogen-to-oxygen ratios reach \\(-0.8\\lesssim\\log({\\rm N/O})\\lesssim0.4\\). Given their low metallicities, these exceptionally high N/O ratios challenge existing models of nucleosynthesis and early galaxy evolution. However, AGN photoionization can alter the emission-line diagnostics used to interpret metallicity and N/O ratio. Are these galaxies genuinely nitrogen-enhanced, what powers their spectra, and what physical environments produce their excess nitrogen?"
+  },
+  {
+    "objectID": "research/high-redshift-agn.html#approach",
+    "href": "research/high-redshift-agn.html#approach",
+    "title": "Widespread AGN Activity in Nitrogen-enhanced Galaxies",
+    "section": "Approach",
+    "text": "Approach\n\nI developed nitrogen-enhanced photoionization models for both AGN narrow-line regions and H II regions. By jointly comparing these models with the available UV and optical emission-line fluxes, as well as UV equivalent widths of eight galaxies at (5&lt;z&lt;10), we simultaneously constrained their dominant excitation source, nitrogen abundance, metallicity, ionization parameter, and gas pressure."
+  },
+  {
+    "objectID": "research/high-redshift-agn.html#key-findings",
+    "href": "research/high-redshift-agn.html#key-findings",
+    "title": "Widespread AGN Activity in Nitrogen-enhanced Galaxies",
+    "section": "Key findings",
+    "text": "Key findings\n\nAGN activity is widespread: Seven of the eight nitrogen-enhanced galaxies are best described by AGN-dominated models.\nThe nitrogen enhancement is genuine: Accounting for AGN emission changes the inferred N/O ratios by no more than approximately 0.1 dex.\nThe galaxies are dense and compact: All eight exhibit high ionization parameters and moderate-to-high gas pressures.\nMassive stellar systems likely supply the nitrogen: Super star clusters containing Wolf–Rayet and other massive stars are the most likely source of the elevated nitrogen abundance.\nEquivalent-width diagnostics are especially effective: UV diagrams incorporating equivalent widths provide the most robust separation of AGNs and star-forming galaxies when nitrogen abundance varies.\n\nThese results reveal a close connection between nitrogen-enhanced environments and active black-hole growth at cosmic dawn. AGNs are present in nearly the entire sample, but their emission cannot explain away the extreme nitrogen abundances.\n\n\n\n\nTop: Best-fit models compared with the observed UV and optical emission-line fluxes. Bottom: The corresponding comparison for rest-frame UV equivalent widths. The models reproduce most measurements and favor AGN excitation in seven of the eight galaxies. See the associated publication for details."
+  },
+  {
+    "objectID": "research/high-redshift-agn.html#associated-publication",
+    "href": "research/high-redshift-agn.html#associated-publication",
+    "title": "Widespread AGN Activity in Nitrogen-enhanced Galaxies",
+    "section": "Associated publication",
+    "text": "Associated publication\n\nThe Nature of Nitrogen-enhanced High-redshift Galaxies\nP. Zhu, J. Trussler, and L. J. Kewley\nThe Astrophysical Journal, 998, 5 (2026)\nRead the journal article →\nRead the arXiv preprint →"
+  },
+  {
+    "objectID": "research/chemical-feedback.html",
+    "href": "research/chemical-feedback.html",
+    "title": "AGN-driven Outflows Carry Metal-Rich Gas",
+    "section": "",
+    "text": "Active galactic nuclei can drive powerful outflows that transport gas throughout their host galaxies. But do these outflows simply redistribute the existing interstellar medium, or do they also alter its chemical and physical properties? Answering this question requires spatially resolved measurements that distinguish AGN-ionized gas from nearby star-forming regions."
+  },
+  {
+    "objectID": "research/chemical-feedback.html#scientific-question",
+    "href": "research/chemical-feedback.html#scientific-question",
+    "title": "AGN-driven Outflows Carry Metal-Rich Gas",
+    "section": "",
+    "text": "Active galactic nuclei can drive powerful outflows that transport gas throughout their host galaxies. But do these outflows simply redistribute the existing interstellar medium, or do they also alter its chemical and physical properties? Answering this question requires spatially resolved measurements that distinguish AGN-ionized gas from nearby star-forming regions."
+  },
+  {
+    "objectID": "research/chemical-feedback.html#approach",
+    "href": "research/chemical-feedback.html#approach",
+    "title": "AGN-driven Outflows Carry Metal-Rich Gas",
+    "section": "Approach",
+    "text": "Approach\n\nBuilding on our decomposition of star formation, AGN photoionization, and shocks, I developed a framework for mapping gas-phase metallicity, ionization parameter, and gas pressure in both H II- and AGN-dominated regions. We applied theoretical emission-line diagnostics to VLT/MUSE observations of nine nearby Seyfert galaxies, enabling a consistent comparison of chemical and physical properties of the ionized gas in their AGN narrow-line regions and surrounding star-forming regions."
+  },
+  {
+    "objectID": "research/chemical-feedback.html#key-findings",
+    "href": "research/chemical-feedback.html#key-findings",
+    "title": "AGN-driven Outflows Carry Metal-Rich Gas",
+    "section": "Key findings",
+    "text": "Key findings\n\nMetal-rich gas in AGN NLRs: AGN narrow-line regions are systematically 0.15–0.30 dex more metal-rich than nearby circumnuclear star-forming regions, an enhancement of approximately 40–100%.\nCentral metallicity peaks: The most metal-rich gas is generally found near the active nucleus.\nEnrichment along outflows: Elevated metallicities extend outward along the AGN ionization cones until they reach the surrounding H II-dominated gas.\nHigher ionization: AGN-dominated regions also exhibit systematically higher ionization parameters than neighboring star-forming regions.\n\nThese results show that AGN-driven outflows do not simply carry chemically uniform gas outward. The observed metallicity excess points to additional enrichment or metal-release processes operating near the galactic nucleus, followed by the outward transport of this metal-rich material.\n\n\n\n\nGas-phase metallicity in NGC 1386 overlaid on an HST image. The central AGN narrow-line region and outflows contain more metal-rich gas than the surrounding circumnuclear star-forming regions."
+  },
+  {
+    "objectID": "research/chemical-feedback.html#associated-publication",
+    "href": "research/chemical-feedback.html#associated-publication",
+    "title": "AGN-driven Outflows Carry Metal-Rich Gas",
+    "section": "Associated publication",
+    "text": "Associated publication\n\nMapping the Gas-Phase Metallicity, Ionization Parameter, and Gas Pressure in Active Galaxies\nP. Zhu, L. J. Kewley, D. Ł. Król, G. Fabbiano, M. Elvis, L. Hernquist, K. Wang, A. M. Garcia, and A. Trindade Falcão\nThe Astrophysical Journal, 2026, submitted\nRead the arXiv preprint →"
+  },
+  {
+    "objectID": "research/agn-photoionization-model.html",
+    "href": "research/agn-photoionization-model.html",
+    "title": "A Self-Consistent Model of AGN Narrow-Line Regions",
+    "section": "",
+    "text": "Emission lines from active galactic nucleus (AGN) narrow-line regions encode the physical and chemical conditions of gas surrounding growing black holes, as well as the shape of the AGN ionizing radiation field. However, previous photoionization models adopted different treatments of dust, elemental abundances, radiation fields, and atomic physics. These inconsistent assumptions produced substantially different emission-line predictions and caused inferred metallicities to disagree by as much as 0.5 dex."
+  },
+  {
+    "objectID": "research/agn-photoionization-model.html#scientific-question",
+    "href": "research/agn-photoionization-model.html#scientific-question",
+    "title": "A Self-Consistent Model of AGN Narrow-Line Regions",
+    "section": "",
+    "text": "Emission lines from active galactic nucleus (AGN) narrow-line regions encode the physical and chemical conditions of gas surrounding growing black holes, as well as the shape of the AGN ionizing radiation field. However, previous photoionization models adopted different treatments of dust, elemental abundances, radiation fields, and atomic physics. These inconsistent assumptions produced substantially different emission-line predictions and caused inferred metallicities to disagree by as much as 0.5 dex."
+  },
+  {
+    "objectID": "research/agn-photoionization-model.html#approach",
+    "href": "research/agn-photoionization-model.html#approach",
+    "title": "A Self-Consistent Model of AGN Narrow-Line Regions",
+    "section": "Approach",
+    "text": "Approach\n\nI systematically investigated how dust treatment, elemental-abundance scaling, the AGN radiation field, and the choice of photoionization code affect predicted emission lines. By comparing models generated with CLOUDY and MAPPINGS directly with observed AGN spectra, I identified a dust-depleted, radiation-pressure-dominated model with nonlinear abundance scaling as the best description of AGN narrow-line regions. Using the updated atomic physics implemented in MAPPINGS V, this model reproduces observed emission lines across ultraviolet, optical, and infrared wavelengths."
+  },
+  {
+    "objectID": "research/agn-photoionization-model.html#key-findings",
+    "href": "research/agn-photoionization-model.html#key-findings",
+    "title": "A Self-Consistent Model of AGN Narrow-Line Regions",
+    "section": "Key findings",
+    "text": "Key findings\n\nConsistent multiwavelength predictions: The model reproduces observed AGN emission lines from ultraviolet to infrared wavelengths.\nPhysically motivated abundances: Nonlinear elemental-abundance relations substantially improve agreement between model predictions and observations.\nRealistic dust and pressure treatment: Dust depletion and radiation pressure are essential for accurately modeling AGN narrow-line-region conditions.\n\nThis observation-calibrated photoionization model establishes a new benchmark for measuring the physical and chemical conditions of AGN narrow-line regions. It also supports the identification and interpretation of high-redshift AGNs for which conventional optical classification methods are unavailable.\n\n\n\n\n\nTop: AGN photoionization models calculated with CLOUDY and MAPPINGS produce broadly consistent predictions. Middle: Dusty (DN) AGN models provide a better match to SDSS DR16 galaxy spectra than dust-free (DF) models. Bottom: Reproducing the AGN spectra in the upper-right region of these optical diagnostic diagrams requires models with a harder AGN ionizing radiation field. The effects of additional model assumptions are explored in the associated publication.\n\n\nModel availability\nThe AGN photoionization models developed in this work are publicly available through GitHub.\n\n\nAssociated publication\n\nA New Photoionization Model of the Narrow-line Region in Active Galactic Nuclei\nP. Zhu, L. J. Kewley, and R. S. Sutherland\nThe Astrophysical Journal, 954, 175 (2023)\nRead the journal article →"
+  },
+  {
+    "objectID": "research/agn-photoionization-model.html#model-availability",
+    "href": "research/agn-photoionization-model.html#model-availability",
+    "title": "A Self-Consistent Model of AGN Narrow-Line Regions",
+    "section": "Model availability",
+    "text": "Model availability\nThe AGN photoionization models developed in this work are publicly available through GitHub."
+  },
+  {
+    "objectID": "research/agn-photoionization-model.html#associated-publication",
+    "href": "research/agn-photoionization-model.html#associated-publication",
+    "title": "A Self-Consistent Model of AGN Narrow-Line Regions",
+    "section": "Associated publication",
+    "text": "Associated publication\n\nA New Photoionization Model of the Narrow-line Region in Active Galactic Nuclei\nP. Zhu, L. J. Kewley, and R. S. Sutherland\nThe Astrophysical Journal, 954, 175 (2023)\nRead the journal article →"
+  },
+  {
+    "objectID": "research/agn-diagnostics.html",
+    "href": "research/agn-diagnostics.html",
+    "title": "A Suite of Theoretical Diagnostics for AGN Narrow-Line Regions",
+    "section": "",
+    "text": "Strong emission lines are among the most powerful probes of the physical and chemical conditions surrounding actively accreting black holes. However, only a limited number of theoretical metallicity diagnostics had been developed for AGN narrow-line regions, and differences among their underlying photoionization models caused inferred metallicities to disagree by as much as 0.5 dex. A unified set of diagnostics is therefore essential for obtaining reliable and internally consistent measurements of AGN narrow-line-region gas."
+  },
+  {
+    "objectID": "research/agn-diagnostics.html#scientific-question",
+    "href": "research/agn-diagnostics.html#scientific-question",
+    "title": "A Suite of Theoretical Diagnostics for AGN Narrow-Line Regions",
+    "section": "",
+    "text": "Strong emission lines are among the most powerful probes of the physical and chemical conditions surrounding actively accreting black holes. However, only a limited number of theoretical metallicity diagnostics had been developed for AGN narrow-line regions, and differences among their underlying photoionization models caused inferred metallicities to disagree by as much as 0.5 dex. A unified set of diagnostics is therefore essential for obtaining reliable and internally consistent measurements of AGN narrow-line-region gas."
+  },
+  {
+    "objectID": "research/agn-diagnostics.html#approach",
+    "href": "research/agn-diagnostics.html#approach",
+    "title": "A Suite of Theoretical Diagnostics for AGN Narrow-Line Regions",
+    "section": "Approach",
+    "text": "Approach\n\nUsing the self-consistent AGN photoionization model developed in Zhu et al. (2023), I constructed 35 ultraviolet and optical emission-line diagnostics for measuring gas-phase metallicity, ionization parameter, gas pressure, and the peak energy of the AGN ionizing radiation field.\nI quantified the sensitivity of each diagnostic to secondary parameters, including gas pressure, ionization parameter, AGN spectral shape, and the adopted nitrogen-abundance relation. Based on these tests, I identified the most robust line-ratio combinations and provided practical recommendations for selecting diagnostics under different observational conditions."
+  },
+  {
+    "objectID": "research/agn-diagnostics.html#key-findings",
+    "href": "research/agn-diagnostics.html#key-findings",
+    "title": "A Suite of Theoretical Diagnostics for AGN Narrow-Line Regions",
+    "section": "Key findings",
+    "text": "Key findings\n\nA unified suite of 35 diagnostics: All diagnostics are derived from the same physical model, enabling internally consistent measurements across ultraviolet and optical wavelengths.\nFour measurable properties: The diagnostics constrain gas-phase metallicity, ionization parameter, gas pressure, and the peak energy of the AGN radiation field.\nReduced parameter degeneracies: Carefully selected line-ratio combinations minimize sensitivity to secondary physical parameters and, under favorable conditions, can reduce model-driven metallicity uncertainties to approximately 0.05 dex.\nDistinct AGN and H II-region calibrations: Diagnostics developed for star-forming regions and AGN narrow-line regions cannot be used interchangeably without introducing systematic biases.\n\nThis unified framework enables consistent studies of AGN-dominated galaxies across a broad range of wavelengths and redshifts, from nearby active galaxies to systems observed with JWST in the early Universe.\n\n\n\n\nTop: Optical AGN metallicity diagnostics. Bottom: Ultraviolet AGN metallicity diagnostics. Each panel shows how the predicted emission-line ratios vary with metallicity. Color denotes the ionization parameter, \\(\\log(U)\\), while solid and dashed curves represent AGN radiation fields with different peak energies. Calibration formulae for these metallicity diagnostics, together with additional diagnostics for ionization parameter, gas pressure, and AGN radiation-field peak energy, are provided in the associated publication.\n\n\nAssociated publication\n\nTheoretical Diagnostics for Narrow-line Regions of Active Galactic Nuclei\nP. Zhu, L. J. Kewley, and R. S. Sutherland\nThe Astrophysical Journal, 977, 187 (2024)\nRead the journal article →"
+  },
+  {
+    "objectID": "research/agn-diagnostics.html#associated-publication",
+    "href": "research/agn-diagnostics.html#associated-publication",
+    "title": "A Suite of Theoretical Diagnostics for AGN Narrow-Line Regions",
+    "section": "Associated publication",
+    "text": "Associated publication\n\nTheoretical Diagnostics for Narrow-line Regions of Active Galactic Nuclei\nP. Zhu, L. J. Kewley, and R. S. Sutherland\nThe Astrophysical Journal, 977, 187 (2024)\nRead the journal article →"
+  },
+  {
+    "objectID": "research/3D-diagram.html",
+    "href": "research/3D-diagram.html",
+    "title": "A Theoretical 3D Diagram for Identifying Shocks",
+    "section": "",
+    "text": "Star formation, AGN photoionization, and shocks often coexist in galaxy centers and produce overlapping optical emission-line signatures. Traditional two-dimensional diagnostic diagrams cannot reliably distinguish shocks from other excitation sources, while existing three-dimensional methods are largely empirical and may not remain valid across the diverse physical conditions found in galaxies. This difficulty in identifying shocks has been a major obstacle to determining where they occur and how they contribute to stellar and AGN feedback."
+  },
+  {
+    "objectID": "research/3D-diagram.html#scientific-question",
+    "href": "research/3D-diagram.html#scientific-question",
+    "title": "A Theoretical 3D Diagram for Identifying Shocks",
+    "section": "",
+    "text": "Star formation, AGN photoionization, and shocks often coexist in galaxy centers and produce overlapping optical emission-line signatures. Traditional two-dimensional diagnostic diagrams cannot reliably distinguish shocks from other excitation sources, while existing three-dimensional methods are largely empirical and may not remain valid across the diverse physical conditions found in galaxies. This difficulty in identifying shocks has been a major obstacle to determining where they occur and how they contribute to stellar and AGN feedback."
+  },
+  {
+    "objectID": "research/3D-diagram.html#approach",
+    "href": "research/3D-diagram.html#approach",
+    "title": "A Theoretical 3D Diagram for Identifying Shocks",
+    "section": "Approach",
+    "text": "Approach\n\nI developed a theoretical three-dimensional diagnostic diagram that combines self-consistent models of H II regions, AGN narrow-line regions, and shocks. The framework explicitly accounts for variations in the AGN radiation field, shock velocity, metallicity, ionization parameter, and other interstellar-medium properties, providing a physically grounded alternative to empirical classification methods."
+  },
+  {
+    "objectID": "research/3D-diagram.html#key-advances",
+    "href": "research/3D-diagram.html#key-advances",
+    "title": "A Theoretical 3D Diagram for Identifying Shocks",
+    "section": "Key advances",
+    "text": "Key advances\n\nThree excitation sources separated simultaneously: The diagram distinguishes star formation, AGN photoionization, and shocks within a common theoretical framework.\nBroad physical conditions included: Variations in the AGN radiation field, shock velocity, and interstellar-medium properties are incorporated directly into the model grids.\nMore robust shock identification: The theoretical framework is less dependent on the properties of a particular empirical calibration sample.\nApplicable to spatially resolved spectroscopy: The diagnostic enables the excitation structure of galaxies to be mapped spaxel by spaxel.\n\nApplying this diagnostic to VLT/MUSE observations of nine nearby Seyfert galaxies revealed a common spatial pattern of star formation, AGN photoionization, and central shocks.\nExplore the central-shock study →\n\n\n\n\nLeft: The theoretical 3D diagnostic diagram developed to separate star formation, AGN photoionization, fast shocks, and pure shocks. Right: Each data point represents one spaxel from the VLT/MUSE IFU observations and is color-coded by the fractional contribution from fast shocks. An interactive version of the 3D diagram can be found in Figure 2 of the online journal."
+  },
+  {
+    "objectID": "research/3D-diagram.html#associated-publication",
+    "href": "research/3D-diagram.html#associated-publication",
+    "title": "A Theoretical 3D Diagram for Identifying Shocks",
+    "section": "Associated publication",
+    "text": "Associated publication\n\nA Theoretical Three-Dimensional Diagram to Separate Star Formation, Active Galactic Nuclei, and Shocks in Galaxies\nP. Zhu, L. J. Kewley, R. S. Sutherland, and K. Grasha\nThe Astrophysical Journal, 988, 261 (2025)\nRead the journal article →"
+  },
+  {
+    "objectID": "research/central-shock.html",
+    "href": "research/central-shock.html",
+    "title": "AGN Feedback Drives Central Shocks in Seyfert Galaxies",
+    "section": "",
+    "text": "Active galactic nuclei influence their host galaxies through radiation, jets, outflows, and shocks. However, these mechanisms often coexist with star formation in galaxy centers and produce similar emission-line signatures. This overlap has made it difficult to determine where shocks occur and how broadly AGN feedback affects the surrounding interstellar medium."
+  },
+  {
+    "objectID": "research/central-shock.html#scientific-question",
+    "href": "research/central-shock.html#scientific-question",
+    "title": "AGN Feedback Drives Central Shocks in Seyfert Galaxies",
+    "section": "",
+    "text": "Active galactic nuclei influence their host galaxies through radiation, jets, outflows, and shocks. However, these mechanisms often coexist with star formation in galaxy centers and produce similar emission-line signatures. This overlap has made it difficult to determine where shocks occur and how broadly AGN feedback affects the surrounding interstellar medium."
+  },
+  {
+    "objectID": "research/central-shock.html#approach",
+    "href": "research/central-shock.html#approach",
+    "title": "AGN Feedback Drives Central Shocks in Seyfert Galaxies",
+    "section": "Approach",
+    "text": "Approach\n\nUsing the theoretical three-dimensional diagnostic diagram I developed, we conducted the first systematic spatial decomposition of star formation, AGN photoionization, and shocks across the central regions of nine nearby Seyfert galaxies. This framework allows the fractional contribution of each excitation source to be mapped throughout each galaxy."
+  },
+  {
+    "objectID": "research/central-shock.html#key-findings",
+    "href": "research/central-shock.html#key-findings",
+    "title": "AGN Feedback Drives Central Shocks in Seyfert Galaxies",
+    "section": "Key findings",
+    "text": "Key findings\n\nCircumnuclear star formation: Star-forming rings or arcs occur at projected radii of approximately 0.8–6 kpc.\nAGN-photoionized bicones: AGN radiation ionizes gas along biconical structures extending to kiloparsec scales.\nCentral fast shocks: Fast shocks are concentrated near the galaxy centers and frequently extend perpendicular to the AGN ionization cones.\nSurrounding pure shocks: Lower-velocity shock-dominated gas surrounds the central fast shocks and also appears locally within star-forming rings.\n\nTogether, these structures reveal a recurring mode of AGN feedback in which jets or winds disturb not only gas along the visible outflow axis but also gas perpendicular to it. AGNs can therefore influence a substantially broader region of their host galaxies than the ionization cones alone would suggest.\n\n\n\n\nExcitation-source decompositions of NGC 1386 and NGC 424, illustrating the spatial distributions of star formation, AGN photoionization, fast shocks, and pure shocks."
+  },
+  {
+    "objectID": "research/central-shock.html#associated-publication",
+    "href": "research/central-shock.html#associated-publication",
+    "title": "AGN Feedback Drives Central Shocks in Seyfert Galaxies",
+    "section": "Associated publication",
+    "text": "Associated publication\n\nCommon Excitation Patterns of Star Formation, Active Galactic Nuclei, and Shocks in Seyfert Galaxies\nP. Zhu, L. J. Kewley, D. Ł. Król, G. Fabbiano, L. Hernquist, R. Sutherland, A. Trindade Falcão, M. Elvis, and R. Middei\nThe Astrophysical Journal, 1009, 30 (2026)\nRead the journal article →"
+  },
+  {
+    "objectID": "research/central-shock.html#press-and-media-coverage",
+    "href": "research/central-shock.html#press-and-media-coverage",
+    "title": "AGN Feedback Drives Central Shocks in Seyfert Galaxies",
+    "section": "Press and media coverage",
+    "text": "Press and media coverage\n\n\nCenter for Astrophysics | Harvard & Smithsonian — “New Study Reveals Common Pattern of Black Hole Activity Shaping Nearby Galaxies”\nSmithsonian Magazine — “Active Supermassive Black Holes May Be Engines of Star Formation, Not Just Destruction, Study Suggests”\nPhys.org — “Active Black Holes Reveal Star-Forming Rings and Shock Waves in Nine Nearby Galaxies”\nScholarPeer — “Growing Black Holes Line Up Stars, Light and Shockwaves”\n\nAdditional coverage: Universe Today, Space.com, and Time News."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Highlights",
+    "section": "",
+    "text": "My research explores how active galactic nuclei influence the physical and chemical evolution of galaxies, from nearby spatially resolved systems to growing black holes in the early Universe."
+  },
+  {
+    "objectID": "research.html#central-shocks-in-seyfert-galaxies",
+    "href": "research.html#central-shocks-in-seyfert-galaxies",
+    "title": "Research Highlights",
+    "section": "Central Shocks in Seyfert Galaxies",
+    "text": "Central Shocks in Seyfert Galaxies\nRevealing how AGN-driven jets and winds disturb gas both along and perpendicular to their outflow axes.\nExplore this research →"
+  },
+  {
+    "objectID": "research.html#metal-rich-agn-driven-outflows",
+    "href": "research.html#metal-rich-agn-driven-outflows",
+    "title": "Research Highlights",
+    "section": "Metal-Rich AGN-driven Outflows",
+    "text": "Metal-Rich AGN-driven Outflows\nRevealing that AGN-driven outflows carry 40–100% more metal-rich gas than neighboring star-forming regions.\nExplore this research →"
+  },
+  {
+    "objectID": "research.html#widespread-agn-activity-in-nitrogen-enhanced-galaxies",
+    "href": "research.html#widespread-agn-activity-in-nitrogen-enhanced-galaxies",
+    "title": "Research Highlights",
+    "section": "Widespread AGN Activity in Nitrogen-enhanced Galaxies",
+    "text": "Widespread AGN Activity in Nitrogen-enhanced Galaxies\nFinding AGN-dominated excitation in seven of eight nitrogen-enhanced galaxies at \\(z&gt;5\\).\nExplore this research →"
+  },
+  {
+    "objectID": "research.html#a-theoretical-3d-diagram-for-identifying-shocks",
+    "href": "research.html#a-theoretical-3d-diagram-for-identifying-shocks",
+    "title": "Research Highlights",
+    "section": "A Theoretical 3D Diagram for Identifying Shocks",
+    "text": "A Theoretical 3D Diagram for Identifying Shocks\nSeparating star formation, AGN photoionization, and shocks using physically grounded emission-line models.\nExplore this research →"
+  },
+  {
+    "objectID": "research.html#a-unified-suite-of-diagnostics-for-agn-narrow-line-regions",
+    "href": "research.html#a-unified-suite-of-diagnostics-for-agn-narrow-line-regions",
+    "title": "Research Highlights",
+    "section": "A Unified Suite of Diagnostics for AGN Narrow-Line Regions",
+    "text": "A Unified Suite of Diagnostics for AGN Narrow-Line Regions\nProviding a unified suite of 35 ultraviolet and optical diagnostics for measuring metallicity, ionization parameter, gas pressure, and the AGN ionizing spectral shape.\nExplore this research →"
+  },
+  {
+    "objectID": "research.html#a-self-consistent-photoionization-model-for-agn-narrow-line-regions",
+    "href": "research.html#a-self-consistent-photoionization-model-for-agn-narrow-line-regions",
+    "title": "Research Highlights",
+    "section": "A Self-Consistent Photoionization Model for AGN Narrow-Line Regions",
+    "text": "A Self-Consistent Photoionization Model for AGN Narrow-Line Regions\nReproducing observed AGN emission lines from ultraviolet to infrared wavelengths with an observation-calibrated physical model.\nExplore this research →"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "My complete and up-to-date publication record is available through NASA ADS and ORCID."
+  }
+]
